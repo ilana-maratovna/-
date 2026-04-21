@@ -1,0 +1,84 @@
+<table>
+
+        <tr>
+            <th>ID</th>
+            <th>Login</th>
+            <th>Password</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>user</td>
+            <td>123</td>
+        </tr>
+
+        <tr>
+            <th>Телефон</th>
+            <th colspan="2" >Почта</th>
+        </tr>
+        <tr>
+            <td >+79999999</td>
+            <td colspan="2">
+                est@mail.ru</td>
+        </tr>
+
+</table>
+
+<style>
+    table {
+        color: rgb(139, 190, 172);
+      
+    }
+    th {
+        border: 1px solid black;
+    }
+    td {
+        border: 1px solid black;
+    }
+    tfoot th {
+        background-color:darkblue;
+    }
+</style>
+
+<h1>romeo</h1>
+<h2>fhgfghhg</h2>
+<p>hjgjhkkjkkjkjl</p>
+<p>Lorem ipsum dolor sit amet consectetur
+     adipisicing elit. Tempora veniam aspernatur quisquam, 
+     repellat optio deserunt. Eos sed officia, distinctio alias
+      architecto asperiores esse, suscipit quam voluptatibus 
+      facere et quos veniam!
+</p>
+
+
+<table>
+    <thead>
+        "Шапка" таблицы, где мы пишем
+        названия ячеек, которые показывают, что в них лежит
+        Например, книга, автор, дата публикации
+    </thead>
+    <tbody> colspan="2" ширина 2 столбцы rowspan="3" высота 3 строки
+        "Тело" таблицы, где отображаются данные
+        например, Война и мир, Толстой, 19ХХгод
+    </tbody>
+    <tfoot>
+    "Подвал таблицы" нужен чтобы дублировать шапку, 
+    либо для контактный данных или указания авторство
+    Издательство ЭКСМО, адрес, почта
+    </tfoot>
+</table>
+
+border-collapse: collapse;
+Без этого свойство у тега table границы каждой ячейки будут "индивидуальные"
+ячейки "раздельные", между ними небольшой отступ
+а если добавить это свойство, то выглядит как стандартная таблица
+например в приложении Excel
+Пример
+table {border-collapse: collapse;}
+td {border: 1px solid black;}
+Border - граница, сначала указываем ее толщину в пикселях,
+ставим пробел и выбираем вид границы, 
+solid - обычная одинарная
+(double - двойная) 
+ставим пробел 
+и выбираем цвет ,например, black
